@@ -15,7 +15,7 @@ Connect command:
 - `reports.sql`: the Exercise 3 reports
 - `reports_output.txt`: sample output of `reports.sql` on the seed data
 
-## Setup (from zero)
+## Setup
 
 Create the database, then create the tables and seed data in this order:
 
