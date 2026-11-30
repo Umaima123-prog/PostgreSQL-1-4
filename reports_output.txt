@@ -1,0 +1,34 @@
+=== Task 1: stock below threshold ===
+  warehouse  |   sku   | on_hand | reserved | available 
+-------------+---------+---------+----------+-----------
+ Karachi Hub | SKU-001 |      20 |       20 |         0
+ Karachi Hub | SKU-005 |       8 |        2 |         6
+ Karachi Hub | SKU-002 |      15 |        0 |        15
+ Lahore Main | SKU-003 |       0 |        0 |         0
+(4 rows)
+
+=== Task 2: warehouse summary ===
+    warehouse    | total_on_hand | total_reserved | total_available 
+-----------------+---------------+----------------+-----------------
+ Islamabad Depot |             0 |              0 |               0
+ Karachi Hub     |            43 |             22 |              21
+ Lahore Main     |           280 |             55 |             225
+(3 rows)
+
+=== Task 3: three lowest-stock products per warehouse ===
+  warehouse  |   sku   | available | rn 
+-------------+---------+-----------+----
+ Karachi Hub | SKU-001 |         0 |  1
+ Karachi Hub | SKU-005 |         6 |  2
+ Karachi Hub | SKU-002 |        15 |  3
+ Lahore Main | SKU-003 |         0 |  1
+ Lahore Main | SKU-002 |        25 |  2
+ Lahore Main | SKU-001 |        40 |  3
+(6 rows)
+
+=== Task 4: stocked in Lahore but not Karachi ===
+   sku   |     name     
+---------+--------------
+ SKU-004 | Packing Tape
+(1 row)
+
